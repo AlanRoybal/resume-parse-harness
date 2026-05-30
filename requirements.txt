@@ -1,0 +1,2 @@
+# curl_cffi bundles its own libcurl-impersonate — no system curl build needed.
+curl_cffi>=0.7

@@ -1,0 +1,18 @@
+# Generated resumes
+build/
+
+# Saved parse responses
+runs/
+
+# Captured requests — contain LIVE session cookies + CSRF tokens. Never commit.
+captures/*.curl
+
+# Your real résumé (PII) stays local. The committed templates are resume.example.*
+resume.typ
+resume.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
